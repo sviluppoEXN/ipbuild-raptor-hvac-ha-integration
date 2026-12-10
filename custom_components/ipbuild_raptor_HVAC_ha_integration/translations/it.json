@@ -1,0 +1,16 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Madoka Raptor",
+        "description": "Il gateway viene rilevato automaticamente in rete, non serve inserire nulla."
+      }
+    },
+    "abort": {
+      "already_configured": "Dispositivo già configurato (indirizzo aggiornato)",
+      "cannot_connect": "Gateway trovato ma non risponde",
+      "auto_discovery": "Non serve aggiungerlo a mano: accendi il gateway e Madoka Raptor viene aggiunto da solo."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Madoka Raptor",
+        "description": "The gateway is discovered automatically on the network, nothing to enter."
+      }
+    },
+    "abort": {
+      "already_configured": "Device already configured (address updated)",
+      "cannot_connect": "Gateway found but it does not respond",
+      "auto_discovery": "No need to add it manually: power on the gateway and Madoka Raptor is added automatically."
+    }
+  }
+}
