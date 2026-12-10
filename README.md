@@ -24,8 +24,7 @@ L'aggiunta manuale da *Aggiungi integrazione* non serve: mostra solo un messaggi
 ## Comandi
 I comandi vanno al gateway (`POST /api/command`), che apre una sessione BLE col Madoka, scrive e rilegge lo stato.
 Il valore richiesto compare subito in Home Assistant e viene confermato alla lettura successiva (qualche secondo).
-Home Assistant non forza mai la lettura dal Madoka: il gateway lo aggiorna da solo ogni 5 minuti e dopo ogni comando,
-per non scaricare le batterie del comando remoto.
+Home Assistant non forza mai la lettura dal Madoka: il gateway lo aggiorna da solo ogni 5 minuti e dopo ogni comando.
 
 ## Modalità ventola
 Lo stato della ventola compare nella scheda climate solo se il firmware include `fan_mode_text` in `/api/status`.
