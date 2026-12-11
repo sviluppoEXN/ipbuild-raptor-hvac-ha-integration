@@ -6,8 +6,7 @@ Espone tutte le entità della discovery MQTT del firmware: **scheda climate** (m
 target, ventola, accensione), power, connessione BLE, luminosità dell'occhio, reset filtro, temperature
 interna/esterna, setpoint, filtro sporco, RSSI WiFi/BLE e informazioni del dispositivo.
 
-[![Apri Home Assistant e aggiungi il repository a HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=sviluppoEXN&repository=ipbuild-raptor-madoka-HA-integration&category=integration)
-
+[![Apri Home Assistant e aggiungi il repository a HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=sviluppoEXN&repository=ipbuild-raptor-HVAC-HA-integration&category=integration)
 ## Requisiti
 - Home Assistant 2025.2.0 o successivo.
 - Gateway con firmware che espone `/api/entities` e `/api/command` (ENT_CFG_REV 1 o successivo), in modalità nDNS.
