@@ -1,14 +1,14 @@
 {
-  "domain": "ipbuild_raptor_madoka_ha_integration",
+  "domain": "ipbuild_raptor_hvac_ha_integration",
   "name": "Madoka Raptor",
   "codeowners": [
     "@cbartoletti"
   ],
   "config_flow": true,
-  "documentation": "https://github.com/sviluppoEXN/ipbuild-raptor-madoka-HA-integration",
+  "documentation": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-madoka-HA-integration/issues",
+  "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration/issues",
   "requirements": [],
   "version": "1.0.0",
   "zeroconf": [
