@@ -1,8 +1,8 @@
 {
   "domain": "ipbuild_raptor_hvac_ha_integration",
-  "name": "Raptor - HVAC",
+  "name": "Raptor-HVAC",
   "codeowners": [
-    "@cbartoletti"
+    "@EXN"
   ],
   "config_flow": true,
   "documentation": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration",
@@ -10,7 +10,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration/issues",
   "requirements": [],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "zeroconf": [
     "_madoka._tcp.local."
   ]

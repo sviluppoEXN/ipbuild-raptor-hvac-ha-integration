@@ -10,8 +10,11 @@ CONF_ENT_SCHEMA = "ent_schema"
 # vengono rimosse dal registro e ricreate da /api/entities.
 ENT_SCHEMA = 1
 
-MANUFACTURER = "EXN"
-MODEL = "Daikin EXN Madoka Raptor"
+DEVICE_NAME = "ipbuild\u00ae Raptor HVAC"
+DEVICE_MANUFACTURER = "EXN - interfaccia comunicazione | comando remoto Daikin Madoka"
+DEVICE_MODEL = "Interfaccia BLE | comando remoto"
+DEVICE_HW_VERSION = "v001"
+SERIAL_PREFIX = ""
 
 DEFAULT_SCAN_INTERVAL = 10    # secondi (/api/status non apre sessioni BLE: legge solo lo stato in cache)
 REQUEST_TIMEOUT = 5           # secondi
