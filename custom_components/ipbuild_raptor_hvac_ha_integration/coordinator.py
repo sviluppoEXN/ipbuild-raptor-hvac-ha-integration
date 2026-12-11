@@ -29,11 +29,14 @@ from .const import (
     CONF_CFG_REV,
     CONF_SERIAL,
     DEFAULT_SCAN_INTERVAL,
+    DEVICE_HW_VERSION,
+    DEVICE_MANUFACTURER,
+    DEVICE_MODEL,
+    DEVICE_NAME,
     DOMAIN,
     FAN_MODE_KEY,
-    MANUFACTURER,
-    MODEL,
     PENDING_TTL,
+    SERIAL_PREFIX,
 )
 
 _LOGGER = logging.getLogger(__name__)
