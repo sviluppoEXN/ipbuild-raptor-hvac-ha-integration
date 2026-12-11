@@ -13,7 +13,7 @@ from .coordinator import MadokaCoordinator
 class MadokaEntity(CoordinatorEntity[MadokaCoordinator]):
     """Una entita' descritta dal firmware in /api/entities."""
 
-    _attr_has_entity_name = True
+    _attr_has_entity_name = False
 
     def __init__(self, coordinator: MadokaCoordinator, desc: dict[str, Any]) -> None:
         super().__init__(coordinator)

@@ -67,7 +67,7 @@ class MadokaClimate(MadokaEntity, ClimateEntity):
 
     def __init__(self, coordinator, desc: dict[str, Any]) -> None:
         super().__init__(coordinator, desc)
-        self._attr_name = None             # la scheda principale prende il nome del dispositivo
+                   # la scheda principale prende il nome del dispositivo
 
     # --- stato ---
     @property
