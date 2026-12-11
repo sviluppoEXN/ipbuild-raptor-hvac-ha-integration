@@ -1,6 +1,6 @@
-# Raptor - HVAC
+# Raptor-HVAC
 
-Integrazione Home Assistant per il gateway **Raptor - HVAC** (interfaccia BLE per il comando remoto
+Integrazione Home Assistant per il gateway **Raptor-HVAC** (interfaccia BLE per il comando remoto
 Daikin Madoka, modalità nDNS / zeroconf).
 Espone tutte le entità della discovery MQTT del firmware: **scheda climate** (modalità, temperatura
 target, ventola, accensione), power, connessione BLE, luminosità dell'occhio, reset filtro, temperature
@@ -14,7 +14,7 @@ interna/esterna, setpoint, filtro sporco, RSSI WiFi/BLE e informazioni del dispo
 ## Installazione
 1. In HACS aggiungi questo repository come *Repository personalizzato*, categoria *Integrazione*, e installa.
 2. Riavvia Home Assistant.
-3. Accendi il gateway: in *Impostazioni → Dispositivi e servizi* **Raptor - HVAC** compare da solo
+3. Accendi il gateway: in *Impostazioni → Dispositivi e servizi* **Raptor-HVAC** compare da solo
    (zeroconf), senza inserire IP o hostname. Se l'IP cambia (DHCP) la voce si aggiorna da sola.
 
 L'aggiunta manuale da *Aggiungi integrazione* non serve: mostra solo un messaggio che rimanda alla scoperta automatica.
@@ -22,7 +22,7 @@ L'aggiunta manuale da *Aggiungi integrazione* non serve: mostra solo un messaggi
 ## Comandi
 I comandi vanno al gateway (`POST /api/command`), che apre una sessione BLE col Raptor - HVAC, scrive e rilegge lo stato.
 Il valore richiesto compare subito in Home Assistant e viene confermato alla lettura successiva (qualche secondo).
-Home Assistant non forza mai la lettura dal Raptor - HVAC: il gateway lo aggiorna da solo ogni 5 minuti e dopo ogni comando.
+Home Assistant non forza mai la lettura dal Raptor-HVAC: il gateway lo aggiorna da solo ogni 5 minuti e dopo ogni comando.
 
 ## Modalità ventola
 Lo stato della ventola compare nella scheda climate solo se il firmware include `fan_mode_text` in `/api/status`.
