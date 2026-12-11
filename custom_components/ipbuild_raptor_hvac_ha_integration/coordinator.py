@@ -68,17 +68,18 @@ class MadokaCoordinator(DataUpdateCoordinator[dict[str, Any]]):
     def value(self, ent_id: str) -> str | None:
         return ((self.data or {}).get("entities") or {}).get(ent_id)
 
+    # coordinator.py
     def device_info(self) -> DeviceInfo:
-        entry = self.config_entry
-        serial = entry.data[CONF_SERIAL]
+        serial = self.config_entry.data[CONF_SERIAL]  # "MADOKA_10BDA3CBE2AC"
+        fw = (self.info or {}).get("fw")  # "26.1.2"
         return DeviceInfo(
-            identifiers={(DOMAIN, serial)},
-            name=self.info.get("name") or f"Madoka Raptor {serial}",
-            manufacturer=MANUFACTURER,
-            model=self.info.get("model") or MODEL,
-            sw_version=self.info.get("fw"),
-            serial_number=serial,
-            configuration_url=f"http://{entry.data[CONF_HOST]}/",
+            identifiers={(DOMAIN, serial)},  # NON cambiare
+            name=DEVICE_NAME,
+            manufacturer=DEVICE_MANUFACTURER,
+            model=DEVICE_MODEL,
+            sw_version=f"v{fw}" if fw else None,
+            hw_version=DEVICE_HW_VERSION,
+            serial_number=serial.removeprefix(SERIAL_PREFIX),
         )
 
     # --- aggiornamento ---
