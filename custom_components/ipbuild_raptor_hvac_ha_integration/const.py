@@ -1,6 +1,6 @@
 """Costanti dell'integrazione Madoka Raptor."""
 
-DOMAIN = "ipbuild_raptor_madoka_ha_integration"
+DOMAIN = "ipbuild_raptor_hvac_ha_integration"
 
 CONF_SERIAL = "serial"
 CONF_CFG_REV = "cfg_rev"      # revisione entita' (ENT_CFG_REV del firmware)
