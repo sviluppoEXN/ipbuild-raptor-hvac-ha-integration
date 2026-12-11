@@ -14,7 +14,7 @@ DEVICE_NAME = "ipbuild\u00ae Raptor HVAC"
 DEVICE_MANUFACTURER = "EXN - interfaccia comunicazione | comando remoto Daikin Madoka"
 DEVICE_MODEL = "Interfaccia BLE | comando remoto"
 DEVICE_HW_VERSION = "v001"
-SERIAL_PREFIX = ""
+SERIAL_PREFIX = "MADOKA_"
 
 DEFAULT_SCAN_INTERVAL = 10    # secondi (/api/status non apre sessioni BLE: legge solo lo stato in cache)
 REQUEST_TIMEOUT = 5           # secondi
