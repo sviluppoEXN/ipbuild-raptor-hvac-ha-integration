@@ -1,6 +1,10 @@
 {
   "domain": "ipbuild_raptor_hvac_ha_integration",
   "name": "Raptor-HVAC",
+  "categories": [
+    "climate.thermostats_heating",
+    "climate.heat_pumps_air_conditioning"
+  ],
   "codeowners": [
     "@sviluppoEXN"
   ],
@@ -10,7 +14,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration/issues",
   "requirements": [],
-  "version": "1.0.6",
+  "version": "1.0.7",
   "zeroconf": [
     "_madoka._tcp.local."
   ]
