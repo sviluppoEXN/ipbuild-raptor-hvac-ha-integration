@@ -15,13 +15,18 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.service_info.zeroconf import ZeroconfServiceInfo
 
 from .api import MadokaApiError, async_get_info
-from .const import CONF_CFG_REV, CONF_ENT_SCHEMA, CONF_SERIAL, DOMAIN, ENT_SCHEMA
+from .const import (
+    CONF_CFG_REV,
+    CONF_ENT_SCHEMA,
+    CONF_SERIAL,
+    DOMAIN,
+    ENT_SCHEMA,
+    INFO_RETRIES,
+    INFO_RETRY_DELAY,
+    MDNS_SERVICE,
+)
 
 _LOGGER = logging.getLogger(__name__)
-
-# Il gateway annuncia l'mDNS prima che il server HTTP sia pronto: si riprova qualche volta
-INFO_RETRIES = 6
-INFO_RETRY_DELAY = 3  # secondi
 
 
 class MadokaConfigFlow(ConfigFlow, domain=DOMAIN):
@@ -49,7 +54,7 @@ class MadokaConfigFlow(ConfigFlow, domain=DOMAIN):
         self, discovery_info: ZeroconfServiceInfo
     ) -> ConfigFlowResult:
         host = discovery_info.host
-        mdns_name = discovery_info.name.split("._madoka.")[0]
+        mdns_name = discovery_info.name.split("." + MDNS_SERVICE.split(".")[0] + ".")[0]
 
         try:
             info = await self._async_fetch_info(host)

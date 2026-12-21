@@ -2,7 +2,7 @@
   "domain": "ipbuild_raptor_hvac_ha_integration",
   "name": "Raptor-HVAC",
   "codeowners": [
-    "@EXN"
+    "@sviluppoEXN"
   ],
   "config_flow": true,
   "documentation": "https://github.com/sviluppoEXN/ipbuild-raptor-HVAC-HA-integration",

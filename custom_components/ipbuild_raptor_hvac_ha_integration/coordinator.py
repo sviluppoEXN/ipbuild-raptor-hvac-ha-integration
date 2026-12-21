@@ -35,6 +35,7 @@ from .const import (
     DEVICE_NAME,
     DOMAIN,
     FAN_MODE_KEY,
+    MSG_COMMAND_FAILED,
     PENDING_TTL,
     SERIAL_PREFIX,
 )
@@ -168,7 +169,7 @@ class MadokaCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         try:
             await async_post_command(session, host, payload)
         except MadokaApiError as err:
-            raise HomeAssistantError(f"Comando non inviato al Madoka: {err}") from err
+            raise HomeAssistantError(MSG_COMMAND_FAILED.format(err=err)) from err
 
         if optimistic:
             expires = monotonic() + PENDING_TTL
