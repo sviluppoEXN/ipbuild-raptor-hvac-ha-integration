@@ -3,14 +3,14 @@
     "flow_title": "{name}",
     "step": {
       "user": {
-        "title": "Raptor-HVAC",
+        "title": "Raptor HVAC Tools",
         "description": "Il gateway viene rilevato automaticamente in rete, non serve inserire nulla."
       }
     },
     "abort": {
       "already_configured": "Dispositivo già configurato (indirizzo aggiornato)",
       "cannot_connect": "Gateway trovato ma non risponde",
-      "auto_discovery": "Non serve aggiungerlo a mano: accendi il gateway e Raptor-HVAC viene aggiunto da solo."
+      "auto_discovery": "Non serve aggiungerlo a mano: accendi il gateway e Raptor HVAC Tools viene aggiunto da solo."
     }
   }
 }
