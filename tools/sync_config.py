@@ -45,6 +45,7 @@ files: dict[Path, dict] = {
     COMP / "manifest.json": {
         "domain": cfg.DOMAIN,
         "name": cfg.NAME,
+        "categories": cfg.CATEGORIES,
         "codeowners": cfg.CODEOWNERS,
         "config_flow": True,
         "documentation": repo_url,

@@ -19,7 +19,7 @@ Il codice Python invece legge questo file direttamente, senza passaggi.
 # Non cambiarlo se non rinomini anche la cartella (e le entita' gia' create si perderebbero).
 DOMAIN = "ipbuild_raptor_hvac_ha_integration"
 
-VERSION = "1.0.10"                   # versione che vede HACS / Home Assistant
+VERSION = "1.0.11"                   # versione che vede HACS / Home Assistant
 NAME = "Raptor HVAC Tools"                # nome dell'integrazione (manifest, hacs.json)
 FLOW_NAME = "Raptor HVAC Tools"         # nome mostrato nella finestra "Aggiungi integrazione" e nei messaggi
 
@@ -28,7 +28,7 @@ FLOW_NAME = "Raptor HVAC Tools"         # nome mostrato nella finestra "Aggiungi
 # ----------------------------------------------------------------------------
 DEVICE_NAME = "ipbuild\u00ae Raptor HVAC"
 DEVICE_MANUFACTURER = "EXN"
-DEVICE_MODEL = "Interfaccia comunicazione BLE | comando remoto Daikin Madoka"
+DEVICE_MODEL = "Interfaccia BLE | comando remoto Daikin Madoka"
 DEVICE_HW_VERSION = "v001"
 SERIAL_PREFIX = "MADOKA_"           # tolto dal seriale mostrato (es. MADOKA_10BDA3CBE2AC -> 10BDA3CBE2AC)
 
@@ -45,6 +45,7 @@ CODEOWNERS = ["@sviluppoEXN"]
 HA_MIN_VERSION = "2025.2.0"
 IOT_CLASS = "local_polling"
 INTEGRATION_TYPE = "device"
+CATEGORIES = ["climate.thermostats_heating", "climate.heat_pumps_air_conditioning"]
 MDNS_SERVICE = "_madoka._tcp.local."
 ZEROCONF_TYPES = [MDNS_SERVICE]
 
