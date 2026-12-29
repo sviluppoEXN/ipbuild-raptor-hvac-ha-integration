@@ -19,7 +19,7 @@ Il codice Python invece legge questo file direttamente, senza passaggi.
 # Non cambiarlo se non rinomini anche la cartella (e le entita' gia' create si perderebbero).
 DOMAIN = "ipbuild_raptor_hvac_ha_integration"
 
-VERSION = "1.0.11"                   # versione che vede HACS / Home Assistant
+VERSION = "1.0.12"                   # versione che vede HACS / Home Assistant
 NAME = "Raptor HVAC Tools"                # nome dell'integrazione (manifest, hacs.json)
 FLOW_NAME = "Raptor HVAC Tools"         # nome mostrato nella finestra "Aggiungi integrazione" e nei messaggi
 
